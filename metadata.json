@@ -1,0 +1,9 @@
+
+{
+  "name": "Gemini Nexus Creative Suite",
+  "description": "A high-performance AI workspace demonstrating the full capabilities of the Gemini ecosystem, including text reasoning, image generation, live audio interaction, and video creation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
